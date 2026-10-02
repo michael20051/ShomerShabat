@@ -89,9 +89,7 @@ fun LoginScreen() {
     // --- בניית ממשק המשתמש (UI) ---
     // Column מסדר את כל מה שבתוכו אחד מתחת לשני
     Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .padding(16.dp), // הוספת ריווח מהקצוות
+        modifier = Modifier.fillMaxSize().padding(16.dp), // הוספת ריווח מהקצוות
         horizontalAlignment = Alignment.CenterHorizontally, // מירכוז לאמצע המסך
         verticalArrangement = Arrangement.Center
     ) {
@@ -128,7 +126,6 @@ fun LoginScreen() {
                     serverResponseText = message
                     if (success) {
                         showDialog = true
-                        serverResponseColor = Color(0xFF4CAF50) // ירוק
                         sharedPreferences.edit {
                             putBoolean("IS_LOGGED_IN", true)
                             putString("USER_PHONE",phone)
